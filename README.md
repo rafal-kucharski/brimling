@@ -56,4 +56,4 @@ Brimling reads them from your disk and sends them nowhere. There is no account. 
 
 This repository holds the releases. The source code is private.
 
-<sub>Brimling is not affiliated with Anthropic or OpenAI. Claude and Codex are trademarks of their owners.</sub>
+<sub>Brimling is an independently developed app. It is not affiliated with, endorsed by or sponsored by Anthropic or OpenAI. Claude, Claude Code and Codex are trademarks of their owners.</sub>
